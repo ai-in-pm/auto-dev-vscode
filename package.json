@@ -324,7 +324,7 @@
   },
   "dependencies": {
     "@langchain/anthropic": "^0.1.16",
-    "@langchain/community": "^0.0.51",
+    "@langchain/community": "^0.3.39",
     "@langchain/core": "^0.1.59",
     "@langchain/openai": "^0.0.28",
     "@unit-mesh/treesitter-artifacts": "^1.5.3",
