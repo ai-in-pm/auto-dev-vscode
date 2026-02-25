@@ -324,8 +324,8 @@
   },
   "dependencies": {
     "@langchain/anthropic": "^0.1.16",
-    "@langchain/community": "^0.0.51",
-    "@langchain/core": "^0.1.59",
+    "@langchain/community": "^1.1.19",
+    "@langchain/core": "^1.1.28",
     "@langchain/openai": "^0.0.28",
     "@unit-mesh/treesitter-artifacts": "^1.5.3",
     "@vscode/l10n": "^0.0.18",
@@ -361,11 +361,11 @@
     "mocha": "^10.0.1",
     "sinon": "^17.0.1",
     "typescript": "^5.4.4",
-    "vite": "^5.2.8",
+    "vite": "^7.3.1",
     "vite-plugin-checker": "^0.6.4",
     "vite-plugin-dts": "^3.8.1",
     "vite-plugin-externalize-deps": "^0.8.0",
-    "vite-plugin-static-copy": "^1.0.2",
+    "vite-plugin-static-copy": "^3.2.0",
     "vitest": "^1.4.0"
   }
 }
